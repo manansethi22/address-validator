@@ -1,0 +1,16 @@
+{
+    "name": "address-validator",
+    "version": "1.0.0",
+    "description": "Validates addresses using USPS API and gpt-5-nano for fuzzy matching",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "start": "node index.js",
+        "validate": "node index.js"
+    },
+    "dependencies": {
+        "axios": "^1.7.2",
+        "dotenv": "^16.4.5",
+        "openai": "^4.52.0"
+    }
+}
